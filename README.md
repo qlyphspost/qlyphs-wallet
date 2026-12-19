@@ -2,10 +2,10 @@
 
 # Qlyphs Wallet
 
-**A non-custodial, post-quantum wallet for [Quantus](https://quantus.com).**
+**A non-custodial, post-quantum wallet for [Quantus](https://quantus.xyz).**
 Every release can be rebuilt from this repository and checked byte for byte against the live site.
 
-[keys.qlyphs.com](https://keys.qlyphs.com) · [Releases](https://github.com/yacinealloul/qlyphs-wallet/releases) · [Security model](apps/keys/README.md#security-model) · [Verify a release](#verify-that-keysqlyphscom-runs-this-code)
+[keys.qlyphs.com](https://keys.qlyphs.xyz) · [Releases](https://github.com/yacinealloul/qlyphs-wallet/releases) · [Security model](apps/keys/README.md#security-model) · [Verify a release](#verify-that-keysqlyphscom-runs-this-code)
 
 ![license MIT](https://img.shields.io/badge/license-MIT-blue) ![signatures ML-DSA-87](https://img.shields.io/badge/signatures-ML--DSA--87-6f42c1) ![builds reproducible](https://img.shields.io/badge/builds-reproducible-2ea44f) ![Node 24](https://img.shields.io/badge/node-24-339933)
 
@@ -27,7 +27,7 @@ at the time of verification.
 
 | | What it is | Source |
 | --- | --- | --- |
-| **[keys.qlyphs.com](https://keys.qlyphs.com)** | The wallet as a web page, for people without the extension. Dapps open it in a popup to connect and approve transactions. | [`apps/keys`](apps/keys/README.md) |
+| **[keys.qlyphs.com](https://keys.qlyphs.xyz)** | The wallet as a web page, for people without the extension. Dapps open it in a popup to connect and approve transactions. | [`apps/keys`](apps/keys/README.md) |
 | **Browser extension** | Chrome (MV3) and Firefox. Its code is installed once, so it is the safer choice for large amounts. | [`apps/extension`](apps/extension/README.md) |
 
 Both run the same wallet code: the same vault, signing and UI. Only the browser glue differs
@@ -160,4 +160,4 @@ To report a vulnerability, or a file whose hash does not match a release, contac
 
 ## License
 
-MIT. A [Qlyphs](https://qlyphs.com) product, not an official Quantus wallet.
+MIT. A [Qlyphs](https://qlyphs.xyz) product, not an official Quantus wallet.
