@@ -27,7 +27,7 @@ at the time of verification.
 
 | | What it is | Source |
 | --- | --- | --- |
-| **[keys.qlyphs.com](https://keys.qlyphs.xyz)** | The wallet as a web page, for people without the extension. Dapps open it in a popup to connect and approve transactions. | [`apps/keys`](apps/keys/README.md) |
+| **[keys.qlyphs.xyz](https://keys.qlyphs.xyz)** | The wallet as a web page, for people without the extension. Dapps open it in a popup to connect and approve transactions. | [`apps/keys`](apps/keys/README.md) |
 | **Browser extension** | Chrome (MV3) and Firefox. Its code is installed once, so it is the safer choice for large amounts. | [`apps/extension`](apps/extension/README.md) |
 
 Both run the same wallet code: the same vault, signing and UI. Only the browser glue differs
