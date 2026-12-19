@@ -5,7 +5,7 @@
 **A non-custodial, post-quantum wallet for [Quantus](https://quantus.xyz).**
 Every release can be rebuilt from this repository and checked byte for byte against the live site.
 
-[keys.qlyphs.com](https://keys.qlyphs.xyz) · [Releases](https://github.com/yacinealloul/qlyphs-wallet/releases) · [Security model](apps/keys/README.md#security-model) · [Verify a release](#verify-that-keysqlyphscom-runs-this-code)
+[keys.qlyphs.com](https://keys.qlyphs.xyz) · [Releases]([https://github.com/yacinealloul/qlyphs-wallet/releases](https://github.com/qlyphspost/qlyphs-wallet)) · [Security model](apps/keys/README.md#security-model) · [Verify a release](#verify-that-keysqlyphscom-runs-this-code)
 
 ![license MIT](https://img.shields.io/badge/license-MIT-blue) ![signatures ML-DSA-87](https://img.shields.io/badge/signatures-ML--DSA--87-6f42c1) ![builds reproducible](https://img.shields.io/badge/builds-reproducible-2ea44f) ![Node 24](https://img.shields.io/badge/node-24-339933)
 
@@ -84,7 +84,7 @@ sends. Dapps talk to either form of the wallet through one interface,
 
 The build is deterministic: the same commit always produces the same bytes. Each release publishes a
 **release hash**, the SHA-256 of the list of SHA-256 hashes of every file the site serves. You can find
-it in the [GitHub release](https://github.com/yacinealloul/qlyphs-wallet/releases) and in the Actions run for its tag.
+it in the [GitHub release](https://github.com/qlyphspost/qlyphs-wallet) and in the Actions run for its tag.
 
 ```sh
 # 1. The live site serves exactly the published release (Node 18+, no install)
